@@ -14,7 +14,6 @@
 
 ## 修改內容
 
-- 修改充電時 Tray電量旁顯示閃電符號
 - 新增AttackShark R5 Ultra
 - 新增Vancer Akitsu
 - 新增Wlmouse Beast Mini
@@ -23,6 +22,10 @@
 - 更改主畫面顯示資訊(小字)
 - 更改Tray刷新&停留機制
 - 更改主畫面手動刷新限制
+- 修改充電時 Tray電量旁顯示閃電符號
+- 新增Rapoo Vt2 Max V2(ulx搬板)
+- 新增Mchose G98V3
+- 新增Mchose K99V3
 
 
 ## 使用方法
