@@ -36,7 +36,8 @@
 
 无需安装、无后台服务、无需管理员权限。
 
-![托盘菜单](docs/tray-menu.png)
+![托盘菜单](<img width="281" height="209" alt="圖片" src="https://github.com/user-attachments/assets/7c2742c2-6760-426f-872c-fb63d2a8811a" />
+)
 
 *托盘菜单列出每台设备及其当前电量，并提供刷新间隔与开机自启开关。*
 
