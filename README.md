@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="docs/icon.png" width="112" alt="Voltide">
+  <img width="112" height="112" alt="Voltide-1024" src="https://github.com/user-attachments/assets/20f907c6-dbe3-478c-a70d-24d63d1d3d36" />
+
+
 </p>
 <h1 align="center">Voltide</h1>
 
@@ -26,6 +28,7 @@
 - 新增Rapoo Vt2 Max V2(ulx搬板)
 - 新增Mchose G98V3
 - 新增Mchose K99V3
+- 更改色彩
 
 
 ## 使用方法
@@ -36,8 +39,10 @@
 
 无需安装、无后台服务、无需管理员权限。
 
-![托盘菜单](<img width="283" height="215" alt="Tray" src="https://github.com/user-attachments/assets/baf31856-d258-412b-a2d2-162f6e11ec25" />
-)
+<img width="283" height="215" alt="Tray" src="https://github.com/user-attachments/assets/f5e76273-10f1-44c2-a3fb-9fd21e7658fb" />
+<img width="938" height="568" alt="Main" src="https://github.com/user-attachments/assets/e72b6508-8114-4b98-8a6f-d555aa3b9448" />
+
+
 
 *托盘菜单列出每台设备及其当前电量，并提供刷新间隔与开机自启开关。*
 
@@ -48,6 +53,7 @@
 | 彩色百分比 + 已填充的闪电 | 设备在线并正常上报 |
 | 灰色百分比 + 空的闪电 | 设备休眠；所示数值为最后一次读数 |
 | `--` 与「设备休眠中」 | 设备处于空闲状态，且从未上报过 |
+| 連線狀態(小字)  | 只會顯示2.4G 及上次更新資料時間  |
 
 ### 设置
 
